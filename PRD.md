@@ -4,11 +4,16 @@
 
 ### 1. Product Overview
 
-**Product Name:** Project Camp Backend  
+**Product Name:** SyncForge 
 **Version:** 1.0.0  
 **Product Type:** Backend API for Project Management System
+**Status: 🚧 Work in Progress — Initial Authentication Module Implemented
 
-Project Camp Backend is a RESTful API service designed to support collaborative project management. The system enables teams to organize projects, manage tasks with subtasks, maintain project notes, and handle user authentication with role-based access control.
+Project SyncForge Backend is a RESTful API service designed to support collaborative project management. The system enables teams to organize projects, manage tasks with subtasks, maintain project notes, and handle user authentication with role-based access control.
+
+Note:
+This version (v1.0.0) includes user authentication, authorization, and basic backend setup.
+Additional modules such as project management, tasks, subtasks, and notes are planned for future releases as part of the product roadmap.
 
 ### 2. Target Users
 
